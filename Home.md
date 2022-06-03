@@ -6,4 +6,4 @@ In the next step, We will learn the basic things about how we can share a video 
 You can combine reality and virtual together!
 
 You can watch this course on this page:
- 
+https://www.youtube.com/watch?v=mY1pCtTcEIs&list=PLoioalm_uXfZRoOgPwpYvGR3e9K2ymoBZ&ab_channel=AbolfazlTanha
